@@ -39,7 +39,7 @@ The model classifies brain MRI scans into 4 categories:
 - **Input Size**: 224×224×3
 - **Total Parameters**: ~30M
 - **Training Dataset**: OASIS Augmented Alzheimer MRI Dataset
-- **Accuracy**: ~95% on test set
+- **Accuracy**: ~75% on validation set
 
 ## 🔐 Authentication
 
